@@ -99,3 +99,7 @@ index chromecast-android 'target_os="android" is_chromecast=true' || true
 # --- Linux Chromecast ---
 
 index chromecast-linux 'target_os="linux" is_chromecast=true' || true
+
+# --- Windows ---
+
+index win 'target_os="win"' || true

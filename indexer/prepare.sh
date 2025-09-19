@@ -31,7 +31,7 @@ if [ ! -f .gclient ]; then
   fetch --no-history --nohooks chromium
 fi
 
-echo "target_os = [ 'linux', 'android', 'chromeos', 'fuchsia' ]" >> .gclient
+echo "target_os = [ 'linux', 'android', 'chromeos', 'fuchsia', 'win' ]" >> .gclient
 
 cd src
 

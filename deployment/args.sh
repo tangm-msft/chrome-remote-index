@@ -34,7 +34,8 @@ INDEX_ASSET_PORT_PAIRS="chrome-index-linux:50051 \
   chrome-index-android:50053 \
   chrome-index-fuchsia:50054 \
   chrome-index-chromecast-linux:50055 \
-  chrome-index-chromecast-android:50056"
+  chrome-index-chromecast-android:50056 \
+  chrome-index-win:50057"
 
 # Absolute path to project root on indexer machine, passed to
 # clangd-index-server.
